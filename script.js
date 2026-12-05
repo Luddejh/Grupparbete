@@ -53,8 +53,9 @@ function generateCategarios() {
     generateEsport();
   } else if (event.target.value == "Äventyr") {
     generatAdventure();
+  } else if (event.target.value == "Alla kategorier") {
+    allCategories();
   }
-  console.log(event.target.value);
 }
 
 function generateSport() {
@@ -78,4 +79,12 @@ function generateEsport() {
   activityTwo.innerHTML = `${activites[1].activityTwo} `;
   vacancies.innerHTML = ` ${activites[1].prisePerPerson} `;
   vacancies.innerHTML = ` ${activites[1].vacancies} `;
+}
+
+function allCategories() {
+  nameTag.innerHTML = ` ${activites.name} `;
+  activityOne.innerHTML = `${activites.activityOne} `;
+  activityTwo.innerHTML = `${activites.activityTwo} `;
+  vacancies.innerHTML = ` ${activites.prisePerPerson} `;
+  vacancies.innerHTML = ` ${activites.vacancies} `;
 }
