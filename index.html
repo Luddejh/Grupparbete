@@ -1,19 +1,211 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-  <div class="activites"></div> 
- <select id="sport" name="inputElement">
-  <option value="">Alla kategorier</option>
-  <option value="E-sport">E-sport</option>
-  <option value="Äventyr">Äventyr</option>
-  <option value="Sport">Sport</option>
-</select>
 
-  <script src="script.js"></script>  
+    <title>Hangout – Bra häng börjar här</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">h</span>
+            hangout
+        </a>
+
+        <nav>
+            <a href="#activities" class="active">
+                Upptäck aktiviteter
+            </a>
+
+            <a href="#how-it-works">
+                Så funkar det
+            </a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#bookings">Mina bokningar</a>
+            <button class="login-button" type="button">
+                ♙ Logga in
+            </button>
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    BRA SÄLLSKAP. ROLIGARE KVÄLLAR.
+                </p>
+
+                <h1>Bra häng börjar här.</h1>
+
+                <p class="hero-description">
+                    Lägg undan mobilen. Samla gänget.
+                    Hitta något kul att göra.
+                </p>
+
+                <p class="hero-note">
+                    ● Plats för både vinnarskallar och glada amatörer.
+                </p>
+
+            </div>
+
+            <div class="hero-image" aria-hidden="true">
+                <div class="pool-table">
+                    <div class="pool-ball ball-green"></div>
+                    <div class="pool-ball ball-black">8</div>
+                    <div class="pool-ball ball-white"></div>
+                    <div class="pool-cue"></div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="activities-section" id="activities">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Vad vill ni hitta på?</h2>
+
+                    <p>
+                        Välj aktivitet, antal platser och boka ert nästa häng.
+                    </p>
+                </div>
+
+                <div class="filter-container">
+
+                    <label for="category-filter">
+                        Filtrera aktiviteter
+                    </label>
+
+                    <select id="category-filter">
+                        <option value="all">Alla kategorier</option>
+                        <option value="Sport">Sport</option>
+                        <option value="Spel">Spel</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="main-layout">
+
+                <div class="activity-list" id="activity-list">
+                    
+                </div>
+
+
+                <aside class="booking-panel" id="bookings">
+
+                    <div class="booking-header">
+
+                        <h2>Mina bokningar</h2>
+
+                        <span class="booking-count" id="booking-count">
+                            0
+                        </span>
+
+                    </div>
+
+                    <div id="booking-list" class="booking-list">
+
+                        <div class="empty-state">
+
+                            <div class="empty-icon">▦</div>
+
+                            <h3>Här börjar en roligare kväll.</h3>
+
+                            <p>
+                                Du har inga bokningar ännu.
+                                Välj en aktivitet så dyker den upp här.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="total-section">
+
+                        <span>Totalt</span>
+
+                        <strong id="total-price">0 kr</strong>
+
+                    </div>
+
+                    <p class="price-note">
+                        ✓ Alla priser visas per person
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="how-it-works" id="how-it-works">
+
+            <h2>Så funkar det</h2>
+
+            <div class="steps">
+
+                <div>
+                    <span>01</span>
+                    <h3>Välj aktivitet</h3>
+                    <p>Hitta något roligt att göra tillsammans.</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <h3>Välj antal platser</h3>
+                    <p>Bestäm hur många som ska följa med.</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <h3>Boka och ha kul</h3>
+                    <p>Din bokning visas direkt på sidan.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <div
+        id="feedback"
+        class="feedback"
+        role="status"
+        aria-live="polite">
+    </div>
+
+
+    <footer>
+        <p>Lite mer spel. Lite mindre vardag.</p>
+        <p>hangout © 2026</p>
+    </footer>
+
 </body>
 </html>
